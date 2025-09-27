@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lisa – Women’s Accessories</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+
+  <!-- Header -->
+  <header class="sticky top-0 bg-black text-white shadow z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold">Lisa</h1>
+      <nav class="space-x-6 hidden md:flex">
+        <a href="#shop" class="hover:underline">Shop</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+      <div class="relative">
+        <button id="cart-btn">🛍️ <span id="cart-count" class="ml-1 bg-red-600 text-white rounded-full px-2 text-sm">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gray-100 py-20 text-center">
+    <h2 class="text-4xl font-bold mb-4">Elevate Your Style with Lisa</h2>
+    <p class="text-lg text-gray-700 mb-6">Discover premium accessories for every occasion.</p>
+    <a href="#shop" class="bg-black text-white px-6 py-3 rounded-lg">Shop Now</a>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10">Featured Products</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+        <!-- Product 1: Chanel Bag -->
+        <div class="bg-gray-100 rounded-3xl p-5 shadow hover:shadow-lg transition">
+          <img src="https://img.freepik.com/free-photo/beautiful-elegance-luxury-fashion-green-handbag_1203-7655.jpg?semt=ais_hybrid&w=740&q=80"
+               alt="Chanel Bag" class="w-full h-60 object-cover rounded-2xl mb-4" />
+          <h3 class="font-medium">Chanel Bag</h3>
+          <p class="text-gray-700">₹7,000</p>
+          <button class="add-to-cart mt-3 bg-black text-white px-4 py-2 rounded-xl w-full hover:opacity-80">Add to Bag</button>
+        </div>
+
+        <!-- Product 2: Bangles -->
+        <div class="bg-gray-100 rounded-3xl p-5 shadow hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1589187155280-48dba3427c20?q=80&w=800&auto=format&fit=crop"
+               alt="Bangles" class="w-full h-60 object-cover rounded-2xl mb-4" />
+          <h3 class="font-medium">Bangles</h3>
+          <p class="text-gray-700">₹30</p>
+          <button class="add-to-cart mt-3 bg-black text-white px-4 py-2 rounded-xl w-full hover:opacity-80">Add to Bag</button>
+        </div>
+
+        <!-- Product 3: Earrings -->
+        <div class="bg-gray-100 rounded-3xl p-5 shadow hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1586942834488-2c87e8e6d528?q=80&w=800&auto=format&fit=crop"
+               alt="Earrings" class="w-full h-60 object-cover rounded-2xl mb-4" />
+          <h3 class="font-medium">Earrings</h3>
+          <p class="text-gray-700">₹700</p>
+          <button class="add-to-cart mt-3 bg-black text-white px-4 py-2 rounded-xl w-full hover:opacity-80">Add to Bag</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-gray-50 py-16 text-center">
+    <h2 class="text-3xl font-bold mb-6">About Lisa</h2>
+    <p class="max-w-3xl mx-auto text-gray-700">Lisa is a women’s accessories brand that blends elegance with affordability. Our collection features timeless designs crafted to complement every woman’s unique style.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-white text-center">
+    <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+    <form class="max-w-md mx-auto space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border px-4 py-2 rounded" required />
+      <input type="email" placeholder="Your Email" class="w-full border px-4 py-2 rounded" required />
+      <textarea placeholder="Your Message" class="w-full border px-4 py-2 rounded" required></textarea>
+      <button type="submit" class="bg-black text-white px-6 py-2 rounded">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white text-center py-6">
+    <p>&copy; 2025 Lisa. All rights reserved.</p>
+  </footer>
+
+  <!-- Cart Script -->
+  <script>
+    const cartCount = document.getElementById('cart-count');
+    const addToCartButtons = document.querySelectorAll('.add-to-cart');
+    let count = 0;
+
+    addToCartButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        count++;
+        cartCount.textContent = count;
+      });
+    });
+  </script>
+</body>
+</html>
